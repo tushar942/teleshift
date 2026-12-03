@@ -22,8 +22,8 @@ export const config = {
   DATABASE_URL: required("DATABASE_URL"),
 
   // Telegram
-  TELEGRAM_BOT_TOKEN: required("TELEGRAM_BOT_TOKEN"),
-  TELEGRAM_ADMIN_ID: optional("TELEGRAM_ADMIN_ID"),
+  TELEGRAM_BOT_TOKEN: required("8972034950:AAGNCgdQK7gnycBwJZ_56IbrIsYdYJ33iIc"),
+  TELEGRAM_ADMIN_ID: optional("7047049923"),
 
   // Manual crypto addresses (fallback)
   USDT_ADDRESS: optional("USDT_ADDRESS", "Not configured"),
